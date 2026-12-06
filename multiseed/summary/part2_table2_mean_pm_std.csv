@@ -1,0 +1,19 @@
+Dataset,Attack,Params,DNN,DkNN,CredWrong
+MNIST,Clean,-,99.0 ± 0.2,98.8 ± 0.3,-
+MNIST,FGSM,eps=0.25,18.4 ± 3.2,42.0 ± 1.5,0.048 ± 0.005
+MNIST,BIM,"eps=0.25, alpha=0.01, iters=100",0.0 ± 0.1,8.0 ± 3.0,0.065 ± 0.006
+MNIST,PGD,"eps=0.25, alpha=0.0125, iters=50",0.1 ± 0.1,8.2 ± 2.9,0.062 ± 0.006
+MNIST,AutoAttack,"eps=0.25, version=standard",0.0 ± 0.0,7.0 ± 3.4,0.062 ± 0.007
+MNIST,CW,"kappa=0, c=0.0001, iters=2000",0.0 ± 0.0,90.0 ± 1.0,0.030 ± 0.009
+SVHN,Clean,-,88.9 ± 0.6,89.4 ± 0.8,-
+SVHN,FGSM,eps=0.05,6.1 ± 2.3,17.9 ± 2.9,0.244 ± 0.011
+SVHN,BIM,"eps=0.05, alpha=0.005, iters=20",0.4 ± 0.1,8.6 ± 2.4,0.359 ± 0.017
+SVHN,PGD,"eps=0.05, alpha=0.0025, iters=50",0.4 ± 0.1,8.3 ± 2.4,0.358 ± 0.017
+SVHN,AutoAttack,"eps=0.05, version=standard",0.1 ± 0.2,8.9 ± 1.7,0.351 ± 0.018
+SVHN,CW,"kappa=0, c=0.0001, iters=2000",0.0 ± 0.0,77.7 ± 0.8,0.192 ± 0.015
+GTSRB,Clean,-,90.7 ± 0.9,90.1 ± 1.0,-
+GTSRB,FGSM,eps=0.1,11.7 ± 0.5,22.3 ± 1.5,0.273 ± 0.016
+GTSRB,BIM,"eps=0.1, alpha=0.005, iters=20",5.4 ± 0.8,11.9 ± 0.7,0.336 ± 0.039
+GTSRB,PGD,"eps=0.1, alpha=0.005, iters=50",3.5 ± 0.8,8.3 ± 1.2,0.340 ± 0.037
+GTSRB,AutoAttack,"eps=0.1, version=standard",0.0 ± 0.0,7.5 ± 1.7,0.360 ± 0.026
+GTSRB,CW,"kappa=0, c=0.0001, iters=2000",0.0 ± 0.0,75.2 ± 2.6,0.175 ± 0.016

@@ -1,0 +1,61 @@
+Dataset,Attack,Scheme,Acc (%),CredWrong
+MNIST,FGSM,DNN,18.4 ± 3.2,-
+MNIST,FGSM,equal,42.0 ± 1.5,0.048 ± 0.005
+MNIST,FGSM,case1,56.5 ± 1.1,0.061 ± 0.006
+MNIST,FGSM,case2,57.3 ± 1.0,0.061 ± 0.006
+MNIST,BIM,DNN,0.0 ± 0.1,-
+MNIST,BIM,equal,8.0 ± 3.0,0.065 ± 0.006
+MNIST,BIM,case1,41.2 ± 0.9,0.083 ± 0.006
+MNIST,BIM,case2,41.1 ± 0.9,0.084 ± 0.006
+MNIST,PGD,DNN,0.1 ± 0.1,-
+MNIST,PGD,equal,8.2 ± 2.9,0.062 ± 0.006
+MNIST,PGD,case1,41.8 ± 1.2,0.080 ± 0.007
+MNIST,PGD,case2,41.6 ± 0.6,0.081 ± 0.007
+MNIST,AutoAttack,DNN,0.0 ± 0.0,-
+MNIST,AutoAttack,equal,7.0 ± 3.4,0.062 ± 0.007
+MNIST,AutoAttack,case1,40.1 ± 0.5,0.078 ± 0.007
+MNIST,AutoAttack,case2,39.6 ± 0.8,0.078 ± 0.007
+MNIST,CW,DNN,0.0 ± 0.0,-
+MNIST,CW,equal,90.0 ± 1.0,0.030 ± 0.009
+MNIST,CW,case1,92.1 ± 0.7,0.049 ± 0.012
+MNIST,CW,case2,92.4 ± 0.8,0.049 ± 0.011
+SVHN,FGSM,DNN,6.1 ± 2.3,-
+SVHN,FGSM,equal,17.9 ± 2.9,0.244 ± 0.011
+SVHN,FGSM,case1,24.4 ± 3.4,0.256 ± 0.013
+SVHN,FGSM,case2,27.7 ± 3.5,0.257 ± 0.014
+SVHN,BIM,DNN,0.4 ± 0.1,-
+SVHN,BIM,equal,8.6 ± 2.4,0.359 ± 0.017
+SVHN,BIM,case1,16.3 ± 2.9,0.354 ± 0.019
+SVHN,BIM,case2,20.1 ± 2.8,0.348 ± 0.018
+SVHN,PGD,DNN,0.4 ± 0.1,-
+SVHN,PGD,equal,8.3 ± 2.4,0.358 ± 0.017
+SVHN,PGD,case1,16.4 ± 2.7,0.352 ± 0.018
+SVHN,PGD,case2,20.3 ± 2.8,0.347 ± 0.019
+SVHN,AutoAttack,DNN,0.1 ± 0.2,-
+SVHN,AutoAttack,equal,8.9 ± 1.7,0.351 ± 0.018
+SVHN,AutoAttack,case1,16.4 ± 1.8,0.343 ± 0.019
+SVHN,AutoAttack,case2,19.8 ± 2.1,0.337 ± 0.019
+SVHN,CW,DNN,0.0 ± 0.0,-
+SVHN,CW,equal,77.7 ± 0.8,0.192 ± 0.015
+SVHN,CW,case1,77.8 ± 0.7,0.218 ± 0.018
+SVHN,CW,case2,78.5 ± 0.8,0.226 ± 0.021
+GTSRB,FGSM,DNN,11.7 ± 0.5,-
+GTSRB,FGSM,equal,22.3 ± 1.5,0.273 ± 0.016
+GTSRB,FGSM,case1,24.3 ± 1.3,0.284 ± 0.017
+GTSRB,FGSM,case2,25.2 ± 1.1,0.291 ± 0.017
+GTSRB,BIM,DNN,5.4 ± 0.8,-
+GTSRB,BIM,equal,11.9 ± 0.7,0.336 ± 0.039
+GTSRB,BIM,case1,14.7 ± 1.6,0.341 ± 0.040
+GTSRB,BIM,case2,15.9 ± 1.6,0.348 ± 0.038
+GTSRB,PGD,DNN,3.5 ± 0.8,-
+GTSRB,PGD,equal,8.3 ± 1.2,0.340 ± 0.037
+GTSRB,PGD,case1,11.4 ± 1.3,0.342 ± 0.039
+GTSRB,PGD,case2,13.3 ± 1.5,0.350 ± 0.038
+GTSRB,AutoAttack,DNN,0.0 ± 0.0,-
+GTSRB,AutoAttack,equal,7.5 ± 1.7,0.360 ± 0.026
+GTSRB,AutoAttack,case1,10.8 ± 2.4,0.359 ± 0.027
+GTSRB,AutoAttack,case2,12.6 ± 2.5,0.365 ± 0.026
+GTSRB,CW,DNN,0.0 ± 0.0,-
+GTSRB,CW,equal,75.2 ± 2.6,0.175 ± 0.016
+GTSRB,CW,case1,74.9 ± 2.8,0.200 ± 0.018
+GTSRB,CW,case2,74.6 ± 2.5,0.207 ± 0.021
